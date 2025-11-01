@@ -1,3 +1,4 @@
+Git
 # Java build files
 *.class
 *.jar
@@ -26,7 +27,7 @@ out/
 Thumbs.db
 
 # Environment files
-.Environment
+.env
 
 # Spring Boot
 target/
@@ -34,7 +35,7 @@ target/
 *.h2.db
 
 # Temporary files
-*.Temp 
+*.tmp
 *.swp 
 
 # Test reports
